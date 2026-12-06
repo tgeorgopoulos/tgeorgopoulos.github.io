@@ -118,3 +118,7 @@
   .vcard figcaption{padding:10px 2px 0;display:flex;flex-direction:column;gap:3px}
   .vcard figcaption span{color:var(--muted);font-size:.75rem}
   @media (max-width:560px){.vgrid{grid-template-columns:1fr}}
+
+  .vgrid.wide{grid-template-columns:repeat(2,1fr)}
+  .vgrid.wide .media{aspect-ratio:16/9}
+  @media (max-width:560px){.vgrid.wide{grid-template-columns:1fr}}
